@@ -87,7 +87,7 @@ gigs to check us out, and/or contact us to check our availability.</p>
 					<img class="img-circle" src="{{ site.baseurl }}/assets/images/venues/GH Logo.jpg" alt="GH" />
 					</div>
 					<h3>Groovy Happening</h3>
-					<h4>6 February 2027</h4>
+					<h4>6 March 2027</h4>
 					<p>Haworth</p>
 				</div> 
 			</div>
@@ -105,7 +105,7 @@ gigs to check us out, and/or contact us to check our availability.</p>
 			<div style="text-align: center;" markdown="1">
 
 **12 December 2026** - Private Party  
-**6 February 2027** - Groovy Happening, Haworth  
+**6 March 2027** - Groovy Happening, Haworth  
 **3 July 2027** - Airedale fund raiser  
 **21 August 2027** - Wedding!  
 
