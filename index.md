@@ -74,21 +74,21 @@ gigs to check us out, and/or contact us to check our availability.</p>
 			<div class="span4">
 				<div class="centered service">
 					<div class="circle-border zoom-in">
-					<img class="img-circle" src="{{ site.baseurl }}/assets/images/venues/PFK30.jpg" alt="PFK" />
-					</div>
-					<h3>Private Party</h3>
-					<h4>12 December 2026</h4>
-					<p>Halifax</p>
-				</div>
-			</div>
-			<div class="span4">
-				<div class="centered service">
-					<div class="circle-border zoom-in">
 					<img class="img-circle" src="{{ site.baseurl }}/assets/images/venues/GH Logo.jpg" alt="GH" />
 					</div>
 					<h3>Groovy Happening</h3>
 					<h4>6 March 2027</h4>
 					<p>Haworth</p>
+				</div>
+			</div>
+			<div class="span4">
+				<div class="centered service">
+					<div class="circle-border zoom-in">
+					<img class="img-circle" src="{{ site.baseurl }}/assets/images/logo.png" alt="PFK" />
+					</div>
+					<h3>Airedale</h3>
+					<h4>3 July 2027</h4>
+					<p>Keighley</p>
 				</div> 
 			</div>
 			<div class="span4">
