@@ -104,12 +104,12 @@ gigs to check us out, and/or contact us to check our availability.</p>
 			<p>&nbsp;</p>
 			<div style="text-align: center;" markdown="1">
 
-**12 December 2026** - Private Party  
 **6 March 2027** - Groovy Happening, Haworth  
 **3 July 2027** - Airedale fund raiser  
 **21 August 2027** - Wedding!  
 
 ### Recent Gigs
+**December 2026** - Aredn Road Club, Halifax  
 **November 2026** - Skipton Cricket Club  
 **August 2026** - Ring O Bells, Thornton  
 **July 2026** - Myrtle Park Bandstand, Bingley  
